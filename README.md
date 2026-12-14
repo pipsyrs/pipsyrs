@@ -1,8 +1,8 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=220&section=header&text=Apip%20Rahman%20Syahidan&fontSize=44&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20%C2%B7%20Database%20%C2%B7%20REST%20API%20Developer&descSize=17&descAlignY=58" width="100%" alt="Apip Rahman Syahidan — Full-Stack, Database & REST API Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=220&section=header&text=Apip%20Rahman%20Syahidan&fontSize=44&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20Freelancer&descSize=17&descAlignY=58" width="100%" alt="Apip Rahman Syahidan - Full-Stack Developer & Freelancer" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Database+%26+REST+API+Developer;Laravel+%E2%80%A2+PHP+%E2%80%A2+Python+%E2%80%A2+JavaScript;Vibe+coder+by+day%2C+sleep+builder+by+night+%F0%9F%98%B4" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&lines=Apip+Rahman+Syahidan+-+Full-Stack+Developer+%26+Freelancer;Laravel+Framework+%26+NextJS;Vibe+coder+by+day%2C+sleep+builder+by+night+%F0%9F%98%B4" alt="Typing intro" />
 
   <p>
     <a href="https://apiprs.my.id"><img src="https://img.shields.io/badge/apiprs.my.id-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -17,8 +17,8 @@
 <?php
 
 $apip = [
-    'role'   => ['Full-Stack Developer', 'Database Developer', 'REST API Developer'],
-    'code'   => ['PHP', 'Laravel', 'Python', 'JavaScript'],
+    'role'   => ['Full-Stack Developer', 'Freelancer'],
+    'code'   => ['Laravel Framework', 'NextJS'],
     'tools'  => ['MySQL', 'Docker', 'Git', 'Linux', 'Postman'],
     'builds' => ['Web apps', 'Information systems', 'Bots & automation', 'Security tooling'],
     'motto'  => 'Vibe coder by day, sleep builder by night.',
@@ -28,7 +28,7 @@ $apip = [
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,python,nodejs,mysql,docker,git,linux,postman,vscode&perline=13" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nextjs,python,nodejs,mysql,docker,git,linux,postman,vscode&perline=14" alt="Tech stack" />
 </p>
 
 ## Featured Projects
